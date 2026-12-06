@@ -24,6 +24,45 @@ CarShop is a modern Android app for browsing and shopping luxury cars, built wit
 | **Saved (Favorites)** | Wishlist grid of favorited cars. |
 | **Profile** | User card, stats, menu actions (orders/saved/payment/settings/help), notification toggle. |
 
+## Screenshots
+
+A quick visual tour of the main screens (dark luxury Material 3 UI), shown side by side:
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/home%20screen.jpg" width="240" alt="Home screen" /><br />
+      <b>Home</b><br />
+      <sub>Greeting, search shortcut, auto-scrolling featured carousel, brand/category filters, and the full car grid.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/search%20screen.jpg" width="240" alt="Search screen" /><br />
+      <b>Search</b><br />
+      <sub>Live search by model, brand, or category with brand chips, popular picks, and a friendly empty state.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/cart%20screen.jpg" width="240" alt="Cart screen" /><br />
+      <b>Cart</b><br />
+      <sub>Per-item thumbnails, quantity steppers, live subtotal/total, and a secure checkout confirmation.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/saved%20screen.jpg" width="240" alt="Saved screen" /><br />
+      <b>Saved (Favorites)</b><br />
+      <sub>Wishlist grid of hearted cars with instant removal and a shortcut back to exploring.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/profile%20screen.jpg" width="240" alt="Profile screen" /><br />
+      <b>Profile</b><br />
+      <sub>Profile card, order/saved/review stats, quick-access menu, notifications toggle, and sign out.</sub>
+    </td>
+    <td align="center" width="33%"></td>
+  </tr>
+</table>
+
+> Note: The Intro (welcome) and Car Detail screens are also part of the app but are not shown above.
+
 ## Architecture
 
 The app uses a lightweight **MVVM** approach with unidirectional data flow:
